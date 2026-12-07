@@ -1,30 +1,21 @@
-## Hi there 👋
+# Hi, I'm Ebenezer 👋
 
-<!--
-**efbrace/efbrace** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack software developer based in Accra, Ghana. I build the screen people
+use and the APIs and data behind it, mostly with TypeScript.
 
-Here are some ideas to get you started:
+[Portfolio](https://efbrace.vercel.app) · [LinkedIn](https://www.linkedin.com/in/efbrace)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+- **Languages:** TypeScript, JavaScript, Python, SQL
+- **Frontend:** React, Next.js, Tailwind CSS, Framer Motion
+- **Backend:** Node.js, NestJS, Express, REST, WebSockets
+- **Mobile:** React Native (CLI), Expo
+- **Data:** PostgreSQL, MongoDB, Prisma, Redis
+- **Tools:** Git, Vercel, AWS, Sanity CMS
 
-# :bar_chart: GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=efbrace&theme=omni&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=efbrace&theme=omni&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=efbrace&theme=omni&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Selected work
+- [DFREE Africa Foundation](https://www.dfreefoundation.org/en) – multilingual (EN/ES/FR) non-profit site, Next.js + Sanity
+- [Kaly's House](https://www.kalyshouse.live/) – 72-hour livestream hub with real-time WebSocket chat
+- [Ball Gbee](https://ballgbee.live) – ticketing and payments for live football screenings in Ghana
 
-## :trophy: GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=efbrace&theme=juicyfresh&no-frame=false&no-bg=true&margin-w=4)
-
-### :writing_hand: Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-### :top: Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=efbrace&limit=5&theme=dracula&combine_all_yearly_contributions=true)
+Most of my professional work is in private company repositories. More on my [portfolio](https://efbrace.vercel.app).
