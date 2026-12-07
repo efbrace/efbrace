@@ -11,7 +11,8 @@ use and the APIs and data behind it, mostly with TypeScript.
 - **Backend:** Node.js, NestJS, Express, REST, WebSockets
 - **Mobile:** React Native (CLI), Expo
 - **Data:** PostgreSQL, MongoDB, Prisma, Redis
-- **Tools:** Git, Vercel, AWS, Sanity CMS
+- **Tools:** Git, Vercel, AWS, Cloudflare, Sanity CMS
+- **AI tools:** Claude, OpenAI, Gemini, Cursor (Grok Build), Codex
 
 ## Selected work
 - [DFREE Africa Foundation](https://www.dfreefoundation.org/en) – multilingual (EN/ES/FR) non-profit site, Next.js + Sanity
